@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+matplotlib
+plotly
+sentence-transformers
+scikit-learn
+torchvision
+langchain
+langchain-text-splitters
+unstructured
+nltk
+PyPDF2
+python-docx
